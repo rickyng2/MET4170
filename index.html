@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="color-scheme" content="light dark" />
+    <link rel="icon" href="data:," />
+    <title>VIVERSE 元宇宙創作與技巧</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800&family=Noto+Sans+TC:wght@400;500;700&family=Noto+Sans+SC:wght@400;500;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="css/styles.css">
+  </head>
+  <body>
+    <header class="top">
+      <div class="top-in">
+        <div class="brand">
+          <h1 id="hTitle">VIVERSE 元宇宙創作與技巧</h1>
+          <p id="hSub"></p>
+        </div>
+        <div class="langbar" role="group" aria-label="Language">
+          <button type="button" data-lang="yue" aria-pressed="true">廣東話</button>
+          <button type="button" data-lang="en" aria-pressed="false">English</button>
+          <button type="button" data-lang="zh" aria-pressed="false">普通话</button>
+        </div>
+      </div>
+    </header>
+    <div class="wrap">
+      <nav class="tabs" aria-label="Sections">
+        <div class="row" role="tablist">
+          <button type="button" role="tab" data-view="overview" aria-selected="true"></button>
+          <button type="button" role="tab" data-view="platform" aria-selected="false"></button>
+          <button type="button" role="tab" data-view="lessons" aria-selected="false"></button>
+          <button type="button" role="tab" data-view="characters" aria-selected="false"></button>
+          <button type="button" role="tab" data-view="playcanvas" aria-selected="false"></button>
+          <button type="button" role="tab" data-view="resources" aria-selected="false"></button>
+        </div>
+      </nav>
+
+      <section class="view on" id="view-overview"></section>
+      <section class="view" id="view-platform"></section>
+      <section class="view" id="view-lessons">
+        <div class="lesson-layout">
+          <div class="llist" id="llist" role="listbox" aria-label="Lessons"></div>
+          <article class="ldetail" id="ldetail"></article>
+        </div>
+      </section>
+      <section class="view" id="view-characters"></section>
+      <section class="view" id="view-playcanvas"></section>
+      <section class="view" id="view-resources"></section>
+
+      <footer id="foot"></footer>
+    </div>
+
+
+
+
+</body>
+</html>
